@@ -1,11 +1,11 @@
 Itinerary:
 - Select group roles  
-    Project Planning:  Arslan
-    Front-End Dev:  
-    Back-End Dev: 
+    Project Planning: Arslan  
+    Front-End Dev: Derrick  
+    Back-End Dev: Gwen  
     Requirement Eng: Prashastha  
     System + Software Design: Hammer  
-    Testing Lead: Eric. 
+    Testing Lead: Eric   
 
 - Make presentation
 
