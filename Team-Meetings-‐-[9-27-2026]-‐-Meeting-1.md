@@ -5,6 +5,6 @@ Itinerary:
     Back-End Dev:  
     Requirement Eng: Prashastha  
     System + Software Design: Hammer. 
-    Testing Lead:   
+    Testing Lead: Eric
 
 - Make presentation
