@@ -17,3 +17,17 @@ I’m asking Sanbor to have someone involved in business development/prospecting
 Rather than prescribing the solution upfront, I’d like you to use that real-world problem to explore what could realistically be built. If we can develop something useful for Sanbor, the longer-term opportunity would be to see whether EMSDC could use the same model to help other companies in our network.
 
 Now I can also provide you with a detailed Abstract before Sunday- issue of course may be that upon discussing this with Sanbor, it could change a great deal. Let me know it’s no trouble at all. 
+
+Prepare a description of your project.
+This should be a polished statement that can be used in all the
+marketing material for your project.
+Identify the stakeholder.
+• Prepare a description of any work that has been completed so
+far.
+• Identify the team member who will lead each major phase of
+the project.
+• Prepare a preliminary project schedule.
+This should include a list of all tasks that need to be completed
+for your project, with a proposed start and end date for each
+task, and a list of the team member(s) assigned to each task.
+• What are the major issues you are dealing with?
