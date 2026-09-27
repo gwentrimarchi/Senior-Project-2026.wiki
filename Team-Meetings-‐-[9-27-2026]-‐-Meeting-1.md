@@ -17,11 +17,10 @@ Itinerary:
     Now I can also provide you with a detailed Abstract before Sunday- issue of course may be that upon discussing this with Sanbor, it could change a great deal. Let me know it’s no trouble at all. 
 
 Project Description:  
-- Prepare a description of your project  
+- Prepare a description of your project This should be a polished statement that can be used in all the marketing material for your project  
     -In partnership with EMSDC, this project explores how Sanbor Corporation, an EMSDC electronics manufacturer, can more effectively identify the right individuals inside target companies and reach them through realistic outreach channels. Using Sanbor's real business development challenges as a test case, the team is exploring what tools or processes could meaningfully improve contact discovery and outreach, with the goal of a model EMSDC could later extend to other companies in its network.
 
-- This should be a polished statement that can be used in all the marketing material for your project  
-- Identify the stakeholder  
+- Identify the stakeholder - Curt Watkins, Sanbor Corporation
 - Work that has been completed so far  
 
 - So far other than correspondence with the stakeholder, no work has been complete up to this point  
