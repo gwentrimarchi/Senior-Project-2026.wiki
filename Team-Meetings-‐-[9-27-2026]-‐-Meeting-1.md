@@ -18,6 +18,8 @@ Itinerary:
 
 Project Description:  
 - Prepare a description of your project  
+    -In partnership with EMSDC, this project explores how Sanbor Corporation, an EMSDC electronics manufacturer, can more effectively identify the right individuals inside target companies and reach them through realistic outreach channels. Using Sanbor's real business development challenges as a test case, the team is exploring what tools or processes could meaningfully improve contact discovery and outreach, with the goal of a model EMSDC could later extend to other companies in its network.
+
 - This should be a polished statement that can be used in all the marketing material for your project  
 - Identify the stakeholder  
 - Work that has been completed so far  
