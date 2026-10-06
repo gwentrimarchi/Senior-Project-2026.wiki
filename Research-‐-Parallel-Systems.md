@@ -1,4 +1,4 @@
-Research on parallel systems and methods
+Research on parallel systems and methods  
 Research Goal: What methods do businesses currently use to identify the right person at a target company and reach out to them?
 
 LinkedIn
