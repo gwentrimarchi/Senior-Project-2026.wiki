@@ -1,5 +1,4 @@
-## Research on parallel systems and methods that could give us good ideas/a jumping off point
-
+## Research on parallel systems and methods
 Research Goal: What methods do businesses currently use to identify the right person at a target company and reach out to them?
 
 LinkedIn
