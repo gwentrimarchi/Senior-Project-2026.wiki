@@ -15,29 +15,29 @@
 *Require stringent medical manufacturing certifications (e.g., ISO 13485) and often source precision cable assemblies and PCBAs.*
 
 ### Abbott Laboratories
-- **Priority & Fit:** Priority A | Total Fit: 15
+- Priority A | Total Fit: 15
 - **Contact:** Michael Ataway (Manager Global Citizenship, Michael.ataway@abbot.com)
-- **Facilities:** None listed
-- **Business Context:** Global healthcare leader specializing in medical devices, diagnostics, and branded generic pharmaceuticals.
-- **Why Sanbor Fits:** Abbott heavily utilizes internal and contract manufacturing for diagnostic instrumentation, patient monitoring hardware, and cardiovascular devices requiring cleanroom assembly, complex wiring, and PCBAs.
+- **Facilities:** None
+- Global healthcare leader specializing in medical devices, diagnostics, and branded generic pharmaceuticals.
+- Abbott heavily utilizes internal and contract manufacturing for diagnostic instrumentation, patient monitoring hardware, and cardiovascular devices requiring cleanroom assembly, complex wiring, and PCBAs.
 
 ### Bausch + Lomb
-- **Priority & Fit:** Priority A | Total Fit: 15
+- Priority A | Total Fit: 15
 - **Contact:** Kimberly Figueiredo (Manager, Supplier Diversity, Kimberly.Figueiredo@bausch.com)
 - **Facilities:** None listed
 - **Business Context:** A leading global eye health company focusing on contact lenses, lens care products, ophthalmic pharmaceuticals, and eye surgery equipment.
 - **Why Sanbor Fits:** Surgical and diagnostic eye-care equipment rely heavily on precision motion-control cabling, electromechanical box builds, and electronic control boards.
 
 ### Bio-Rad Laboratories
-- **Priority & Fit:** Priority A | Total Fit: 15
+- Priority A | Total Fit: 15
 - **Contact:** Theresa Schenk (Corporate Procurement Manager, Indirect, theresa_schenk@bio-rad.com)
 - **Facilities:**
   - Hercules, CA - Analytical Instruments
-- **Business Context:** Manufacturer and distributor of life science research products and clinical diagnostic testing equipment.
-- **Why Sanbor Fits:** Their analytical instruments require precision circuit board assemblies and micro-wiring harnesses.
+- Manufacturer and distributor of life science research products and clinical diagnostic testing equipment.
+- Their analytical instruments require precision circuit board assemblies and micro-wiring harnesses.
 
 ### Boston Scientific
-- **Priority & Fit:** Priority A | Total Fit: 15
+- Priority A | Total Fit: 15
 - **Contact:** Trevor Boylston (Supplier Diversity Manager - Global Sourcing, Trevor.Boylston@bsci.com)
 - **Facilities:**
   - St. Paul, MN
@@ -45,8 +45,8 @@
   - Maple Grove, MN
   - Johns Creek, GA
   - Spencer, IN
-- **Business Context:** Major developer and manufacturer of medical devices used in interventional cardiology, rhythm management, endoscopy, and urology.
-- **Why Sanbor Fits:** Boston Scientific relies heavily on contract manufacturing partners for cleanroom medical device assembly, catheter-line wiring, and internal electronic components across major hubs like Maple Grove, MN and Spencer, IN.
+- Major developer and manufacturer of medical devices used in interventional cardiology, rhythm management, endoscopy, and urology.
+- Boston Scientific relies heavily on contract manufacturing partners for cleanroom medical device assembly, catheter-line wiring, and internal electronic components across major hubs like Maple Grove, MN and Spencer, IN.
 
 ### Cook Medical
 - **Priority & Fit:** Priority A | Total Fit: 15
