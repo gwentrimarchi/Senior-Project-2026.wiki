@@ -1,20 +1,17 @@
-# FootInTheDoor
- 
-Senior project (CI 491) sponsored by EMSDC (Philadelphia), working with partner Sanbor. The goal is a system that analyzes prospective customer companies with as little manual input as possible, extrapolating from the input list or gathering information from public web sources.
- 
+
 ## Design Principles
  
-- **Public data only.** No LinkedIn scraping.
-- **Every fact has its source:** URL, retrieval date, and supporting quote.
-- **Sourced vs. inferred.** Quoted facts are labeled *sourced*. Conclusions are labeled *inferred* and list the facts they rely on.
-- **Human verification at the end.** The user validates and interprets the analysis.
+- Public data only, no LinkedIn scraping
+- Every fact has its source (URL, retrieval date, and supporting quote)
+- Quoted facts are labeled *sourced*. Conclusions are labeled *inferred* and list the facts they rely on
+- Human verification at the end, the user validates and interprets the analysis
+
 ## AI Pipeline
- 
 ### 1. Ingest DB
  
 This is **not** the database Sanbor gave us. That database is essentially what we are trying to generate (plus additional information). The input we ingest should be as simple as possible, since efficiency is the whole point: the prospective company name, company website, and anything else that is critically useful.
  
-> **Open question:** Do we work only from the list given by Sanbor, or do we also seek additional companies?
+> Do we work only from the list given by Sanbor, or do we also seek additional companies?
  
 - Normalize company names and domains.
 - Ensure everything is consistent and that all sites are valid, so the search API starts on the right page.
@@ -27,9 +24,9 @@ This is **not** the database Sanbor gave us. That database is essentially what w
 **Tavily**
 - Free tier gives 1,000 API credits per month.
 - Calls cost 1 to 2 credits depending on search depth (roughly 500 to 1,000 searches per month).
-- A free student plan is a possibility.
-**Brave**
-- Potential fallback if Tavily doesn't work out.
+- A free student plan is a possibility
+- Brave is a potential fallback if Tavily doesn't work out 
+
 ### 3. LLM Reads Pages and Returns Info
  
 - The model receives a page plus a JSON schema and returns fields such as buying trigger, target role, facility, and date.
@@ -38,7 +35,7 @@ This is **not** the database Sanbor gave us. That database is essentially what w
 - Develop on free or local models.
 - Put the model behind a provider-agnostic interface so swapping Claude, Gemini, or a local model is a config change. This also lets us compare which works best.
 - Build a non-LLM baseline first: keyword- and rule-based trigger detection plus templated explanations (a fallback if the LLM is deemed too expensive).
-- Tooling notes: PyTorch for any local model work, SQLite for storage.
+- Tooling notes: PyTorch for any local model work, SQLite for storage (my personal fav)
 ### 4. Score
  
 - A weighted formula built from Sanbor's fit score, our "perfect customer" definition, capability match, and detected buying triggers.
@@ -52,9 +49,8 @@ One profile per company, containing:
 - Target roles by department and facility
 - Contacts (with source and verified flag)
 - Triggers (with date and source)
-- Classification
-- Next step
-Export to CSV/PDF.
+- Classification  
+Export to CSV/PDF
  
 ## Fact Record
  
@@ -79,12 +75,4 @@ Every piece of data in a company profile is one of these records:
 | Cost and speed at scale | Caching, batch processing, small models for simple steps |
 | Stale or changed pages | Store retrieval dates and page snapshots |
 | JS-heavy or paywalled pages | Skip them |
- 
-## Suggested Team Split
- 
-- **Data and ingestion:** spreadsheet parsing, validation, company/domain resolution
-- **Retrieval:** search queries, fetching, caching
-- **LLM extraction:** prompts, schema, verification check
-- **Scoring and evaluation:** formula, calibration, ground-truth comparison
-- **Frontend and export:** profile view, filters, citations UI
  
